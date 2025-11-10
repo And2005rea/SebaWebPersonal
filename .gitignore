@@ -1,0 +1,258 @@
+# Next.js
+/.next/
+/out/
+*.tsbuildinfo
+
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Testing
+/coverage
+
+# Production
+/build
+/dist
+/artifacts
+/cache
+
+# Environment files
+.env*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vercel
+.vercel
+
+# System and macOS files
+.DS_Store
+*.log
+*.pem
+.Trash/
+Pictures/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Virtual environments
+venv/
+.venv/
+old_env/
+
+# Parent directories and other projects
+../*
+../../*
+../../../*
+**/node_modules/
+**/.next/
+**/out/
+
+# Explicitly exclude specific projects and directories
+*.code-workspace
+*.blend
+*.stl
+.*/
+100\ Días\ App/
+100\ días\ Hábitos/
+ARMenuApp/
+ARMenuAppNew/
+Applications/
+AvatarAI-Tarjeta-QR/
+CDF\ OBS.json
+CallAgent-main/
+ChatGrow*/
+Claude\ Dev\ Caché/
+ComfyUI/
+Creative\ Cloud\ Files*/
+Desktop/
+Developer/
+Documents/
+Downloads/
+ENGAGE/
+Elite\ Hunters*/
+ExperTrainerAI/
+Experiencia\ AR\ Meta/
+Financial_Intelligence/
+FitTrack/
+FocusTag/
+FocusTagApp/
+FocusTagV2/
+FocusTagV3/
+Funnel\ Maker/
+Library/
+LivePortrait/
+MEGA*/
+Miniconda3-latest-MacOSX-arm64.sh
+Movies/
+Music/
+PartyWave/
+Pictures/
+Programming\ Projects/
+Proposal\ Craft/
+PycharmProjects/
+RealTimeDataViz/
+SocialBlockerApp/
+Test/
+Trail\ Running\ App*/
+UnrealEngine/
+Visulizador\ Población/
+WebAR-Art/
+accountability-partner-app/
+adcreatorhub-presentation/
+adpilot-ai/
+ai-calls/
+ai-code-assistant/
+ai-dev/
+ai-process-optimizer/
+ai_call_assistant/
+aistartup-builder/
+audio_enhancer_ai/
+base-baileys-memory/
+base-js-venom-postgres/
+budgetai-pro-landing/
+catif-website/
+chatgrow-2025-v2/
+chatgrow-2025/
+chatgrow-test-galileo/
+chatgrow2025/
+che-eric-2/
+che-eric/
+cineastas-del-futuro-metaverse/
+claude-autonomous-dev/
+claude-engineer*/
+com.user.focusmode.plist
+consultoría-ia-2/
+consultoría-ia/
+contactiq/
+control-time/
+conversaciones-con-claude/
+conversational-ai-twilio/
+conversational-simulator/
+creadores-del-futuro/
+creator-framework/
+creators-app/
+crypto_trading_ai/
+data/
+deckcreator-ai/
+development/
+edtech-app/
+env/
+eos-platform/
+expert-platform-v2/
+expert-platform/
+fal-ai-project/
+financial-projections/
+fitinfluencer-app/
+fitness-platform/
+fitness-tracker/
+food-tracker/
+form-creator/
+funnel-builder/
+google-meet-agenda/
+gpt-custom-subscription/
+gpt-for-whatsapp/
+gpt-subscription/
+iCloud\ Drive*/
+jesse/
+jesse_docker/
+jesse_env/
+l10-timer*/
+learnwise/
+lectura-pro/
+libcurl.framework/
+lifemaster/
+llama-models/
+lp-ari-katz/
+marketing-funnel-dashboard/
+mcp-client/
+mexc-trading-ai/
+mi-onboarding-eos/
+mi-sitio-web/
+mi_entorno/
+microdao-rewards/
+microskill-landing/
+mindmap-generator/
+mvparty/
+my-app/
+my-conversational-agent/
+mystic-insights/
+nacho-berti-website/
+news_monitor*/
+nexus-platform/
+nltk_data/
+nutriplan/
+partner-agreement-app/
+passconnect/
+persona-ai-mvp/
+persona-brand-calculator/
+persona-brand-v2/
+persona-brand-v3/
+predictive-simulation/
+presupuestos-app/
+presupuestos-ruptive/
+produsys/
+proyecciones-financieras/
+proyecciones-marketing/
+proyecto-llamadas/
+proyecto_analisis_comportamiento/
+pytorch-venv/
+rupiveagents-app/
+ruptive-agents/
+ruptive-ai-consulting/
+ruptive-ai/
+ruptive-website-simplificado/
+ruptive-website/
+ruptivewp-kommo-v2/
+ruptivewp/
+sales-training-platform/
+school-of-creators-2025-new/
+school-of-creators-deck/
+school-of-creators-finance/
+school-of-creators-financial-model/
+school-of-creators-pitch-deck-new-2025/
+school-of-creators-pitch-deck/
+school-of-creators-web-2025-new/
+school-of-creators-web-2025/
+sebastian-chuffer-portfolio/
+server.cert
+server.key
+social-web-app/
+source/
+src/
+startup-financial-modeler/
+taskaicoach/
+temp_backup/
+terapia-ia/
+tinder-assistant/
+twilio-elevenlabs-agent/
+twilio-elevenlabs-integration/
+weather/
+web-eos-tractionl-10-v2/
+whatbot/
+whatsapp-ai-chatbot/
+whatsapp-bot/
+whatsapp-chatgpt/
+whatsapp-gpt-bot-duplicate-duplicate/
+whatsapp-gpt-bot/
+your-flask-app/
+
+# Other
+*.bak
+*.swp
+*.save
+bot.qr.png
+*.class.log
+.codegpt/
+out.zip
+.vercel
